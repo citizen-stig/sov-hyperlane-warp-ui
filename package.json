@@ -18,9 +18,9 @@
     "@emotion/styled": "^11.13.0",
     "@headlessui/react": "^2.2.0",
     "@hyperlane-xyz/registry": "23.1.0",
-    "@hyperlane-xyz/sdk": "18.2.0",
-    "@hyperlane-xyz/utils": "18.2.0",
-    "@hyperlane-xyz/widgets": "18.2.0",
+    "@hyperlane-xyz/sdk": "https://pkg.pr.new/Sovereign-Labs/hyperlane-monorepo/@hyperlane-xyz/sdk@30a11ad",
+    "@hyperlane-xyz/utils": "https://pkg.pr.new/Sovereign-Labs/hyperlane-monorepo/@hyperlane-xyz/utils@30a11ad",
+    "@hyperlane-xyz/widgets": "https://pkg.pr.new/Sovereign-Labs/hyperlane-monorepo/@hyperlane-xyz/widgets@30a11ad",
     "@interchain-ui/react": "^1.23.28",
     "@metamask/post-message-stream": "6.1.2",
     "@metamask/providers": "10.2.1",
@@ -111,6 +111,8 @@
     "react-fast-compare": "^3.2",
     "viem": "^2.21.41",
     "zustand": "^4.4",
-    "starknetkit@npm:2.6.1": "patch:starknetkit@npm%3A2.6.1#~/.yarn/patches/starknetkit-npm-2.6.1-61cd76646d.patch"
+    "starknetkit@npm:2.6.1": "patch:starknetkit@npm%3A2.6.1#~/.yarn/patches/starknetkit-npm-2.6.1-61cd76646d.patch",
+    "@hyperlane-xyz/sdk": "https://pkg.pr.new/Sovereign-Labs/hyperlane-monorepo/@hyperlane-xyz/sdk@30a11ad",
+    "@hyperlane-xyz/utils": "https://pkg.pr.new/Sovereign-Labs/hyperlane-monorepo/@hyperlane-xyz/utils@30a11ad"
   }
 }

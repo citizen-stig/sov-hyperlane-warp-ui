@@ -47,7 +47,7 @@ export function isValidMultiCollateralToken(
 ) {
   // HypNative tokens are Collaterized but does not contain collateralAddressOrDenom (most of the time)
   if (
-    (!originToken.collateralAddressOrDenom && !originToken.isHypNative()) ||
+    (!originToken.collateralAddressOrDenom && !originToken.isHypToken()) ||
     !TOKEN_COLLATERALIZED_STANDARDS.includes(originToken.standard)
   )
     return false;
@@ -59,7 +59,7 @@ export function isValidMultiCollateralToken(
 
   if (
     !destinationToken ||
-    (!destinationToken.collateralAddressOrDenom && !destinationToken.isHypNative()) ||
+    (!destinationToken.collateralAddressOrDenom && !destinationToken.isHypToken()) ||
     !TOKEN_COLLATERALIZED_STANDARDS.includes(destinationToken.standard)
   )
     return false;

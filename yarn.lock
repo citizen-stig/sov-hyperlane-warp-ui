@@ -4639,14 +4639,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@hyperlane-xyz/core@npm:9.0.9":
-  version: 9.0.9
-  resolution: "@hyperlane-xyz/core@npm:9.0.9"
+"@hyperlane-xyz/core@npm:9.0.8":
+  version: 9.0.8
+  resolution: "@hyperlane-xyz/core@npm:9.0.8"
   dependencies:
     "@arbitrum/nitro-contracts": "npm:^1.2.1"
     "@chainlink/contracts-ccip": "npm:^1.5.0"
     "@eth-optimism/contracts": "npm:^0.6.0"
-    "@hyperlane-xyz/utils": "npm:18.2.0"
+    "@hyperlane-xyz/utils": "npm:18.1.0"
     "@matterlabs/hardhat-zksync-solc": "npm:1.2.5"
     "@matterlabs/hardhat-zksync-verify": "npm:1.7.1"
     "@openzeppelin/contracts": "npm:^4.9.3"
@@ -4655,40 +4655,40 @@ __metadata:
     "@ethersproject/abi": "*"
     "@ethersproject/providers": "*"
     "@types/sinon-chai": "*"
-  checksum: 10/ee197a02cdc180c78dc2ae4151d9b1aaeada405e3733fababc1d5728b8140bba44adee78375f9cd693e783f2581326e975186d8536eaa530d57461de723d3d9f
+  checksum: 10/d216955f712df9985a18fa0cead82bce84ceb1321a0d58366260177aee4bb0f4b15c1405f4849d34fcb10d91cc8cdf623a7568905dedd50e62b347f01f072756
   languageName: node
   linkType: hard
 
-"@hyperlane-xyz/cosmos-sdk@npm:18.2.0":
-  version: 18.2.0
-  resolution: "@hyperlane-xyz/cosmos-sdk@npm:18.2.0"
+"@hyperlane-xyz/cosmos-sdk@npm:18.1.0":
+  version: 18.1.0
+  resolution: "@hyperlane-xyz/cosmos-sdk@npm:18.1.0"
   dependencies:
     "@cosmjs/stargate": "npm:^0.32.4"
-    "@hyperlane-xyz/cosmos-types": "npm:18.2.0"
-  checksum: 10/d3b3f9c007bc9d0aa8b18c1d7107a7bae94b7740802effe7635d71e72cd53b31224cb2e9f21882e12cf2934e6d341c412b9dfbbb0a8e21c2cc3b4cef52148f9f
+    "@hyperlane-xyz/cosmos-types": "npm:18.1.0"
+  checksum: 10/35208e07e3df3fe10469c322b3c248eca63d4f0ee920be2319023a8066d4ece7ce52038c2d885c7b38dd97ff9d4e820c63781bf150fa6d8b064244a348039ccd
   languageName: node
   linkType: hard
 
-"@hyperlane-xyz/cosmos-types@npm:18.2.0":
-  version: 18.2.0
-  resolution: "@hyperlane-xyz/cosmos-types@npm:18.2.0"
+"@hyperlane-xyz/cosmos-types@npm:18.1.0":
+  version: 18.1.0
+  resolution: "@hyperlane-xyz/cosmos-types@npm:18.1.0"
   dependencies:
     long: "npm:^5.2.4"
     protobufjs: "npm:^7.4.0"
-  checksum: 10/005ad7f474c24c304b25debefe8d334675d6e7d2a28bacb2b075d559580d5e7238006131a7d8792cc9b572850e107ec5c720f19b6e69b769fc12a13ce244d63e
+  checksum: 10/542e8870014636ad53c3bb3838db7fb01cdb61f93e2c162012e9e401ad62bce3340df6ab9bcc27ffd5a485b8bb44db40f356ab377a4b5527c49e6213122c6859
   languageName: node
   linkType: hard
 
-"@hyperlane-xyz/radix-sdk@npm:18.2.0":
-  version: 18.2.0
-  resolution: "@hyperlane-xyz/radix-sdk@npm:18.2.0"
+"@hyperlane-xyz/radix-sdk@npm:18.1.0":
+  version: 18.1.0
+  resolution: "@hyperlane-xyz/radix-sdk@npm:18.1.0"
   dependencies:
-    "@hyperlane-xyz/utils": "npm:18.2.0"
+    "@hyperlane-xyz/utils": "npm:18.1.0"
     "@radixdlt/babylon-core-api-sdk": "npm:^1.3.0"
     "@radixdlt/babylon-gateway-api-sdk": "npm:^1.10.1"
     "@radixdlt/radix-engine-toolkit": "npm:^1.0.5"
     bignumber.js: "npm:^9.1.1"
-  checksum: 10/1a8c59655a9898c6855b6a39bfd98feaed76148f7a462e89b7d30785729fb02e8924a621f14ab3338ce4d9f566cf7dbec66785041961d342ed6e7795c217e537
+  checksum: 10/9d4450b1d4c555fea29e15ddbfab6969cf914cdd5fda64de12daabb146f822675cb4577f0bdf5b5dfa64bbeafcfc359d3422a64d315b2419fb60742840621a1a
   languageName: node
   linkType: hard
 
@@ -4703,26 +4703,28 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@hyperlane-xyz/sdk@npm:18.2.0":
-  version: 18.2.0
-  resolution: "@hyperlane-xyz/sdk@npm:18.2.0"
+"@hyperlane-xyz/sdk@https://pkg.pr.new/Sovereign-Labs/hyperlane-monorepo/@hyperlane-xyz/sdk@30a11ad":
+  version: 18.1.0
+  resolution: "@hyperlane-xyz/sdk@https://pkg.pr.new/Sovereign-Labs/hyperlane-monorepo/@hyperlane-xyz/sdk@30a11ad"
   dependencies:
     "@arbitrum/sdk": "npm:^4.0.0"
     "@aws-sdk/client-s3": "npm:^3.577.0"
     "@chain-registry/types": "npm:^0.50.122"
     "@cosmjs/cosmwasm-stargate": "npm:^0.32.4"
     "@cosmjs/stargate": "npm:^0.32.4"
-    "@hyperlane-xyz/core": "npm:9.0.9"
-    "@hyperlane-xyz/cosmos-sdk": "npm:18.2.0"
-    "@hyperlane-xyz/radix-sdk": "npm:18.2.0"
-    "@hyperlane-xyz/starknet-core": "npm:18.2.0"
-    "@hyperlane-xyz/utils": "npm:18.2.0"
+    "@hyperlane-xyz/core": "npm:9.0.8"
+    "@hyperlane-xyz/cosmos-sdk": "npm:18.1.0"
+    "@hyperlane-xyz/radix-sdk": "npm:18.1.0"
+    "@hyperlane-xyz/starknet-core": "npm:18.1.0"
+    "@hyperlane-xyz/utils": "https://pkg.pr.new/Sovereign-Labs/hyperlane-monorepo/@hyperlane-xyz/utils@30a11addd107d4c92e22db8c0b14b43d004e421b"
     "@safe-global/api-kit": "npm:1.3.0"
     "@safe-global/protocol-kit": "npm:1.3.0"
     "@safe-global/safe-core-sdk-types": "npm:2.3.0"
     "@safe-global/safe-deployments": "npm:1.37.32"
     "@solana/spl-token": "npm:^0.4.9"
     "@solana/web3.js": "npm:^1.95.4"
+    "@sovereign-sdk/modules": "npm:^0.1.5"
+    "@sovereign-sdk/web3": "npm:^0.10.0"
     bignumber.js: "npm:^9.1.1"
     compare-versions: "npm:^6.1.1"
     cosmjs-types: "npm:^0.9.0"
@@ -4736,22 +4738,22 @@ __metadata:
   peerDependencies:
     "@ethersproject/abi": "*"
     "@ethersproject/providers": "*"
-  checksum: 10/b6ad4b03596a0d6e014898c0b362cc46be4aff263122ffef71909e5464c0341c39c8bc436c11f21bb388b016851fda28d5088057f6d61c0c4310a500f7ad1855
+  checksum: 10/223f45753f75d044e7b4dc2bf92f44d5948366b4830a45a42ab8cb9938902b4c482fbebd5e9284ff1e0e6a764e7c893a55805849599a17fb47af037b796bdc5b
   languageName: node
   linkType: hard
 
-"@hyperlane-xyz/starknet-core@npm:18.2.0":
-  version: 18.2.0
-  resolution: "@hyperlane-xyz/starknet-core@npm:18.2.0"
+"@hyperlane-xyz/starknet-core@npm:18.1.0":
+  version: 18.1.0
+  resolution: "@hyperlane-xyz/starknet-core@npm:18.1.0"
   dependencies:
     starknet: "npm:^7.4.0"
-  checksum: 10/577e4d36a46518e739500c0e1a57f31558255da3a2e7839d1ce89691f9bae827535e6c670e0ce369bbb620da31e6f34c224cf7569126390e31a4e6ad35e13975
+  checksum: 10/6a34730dc414d57bbb8f44914c488b306aaec38117585e8fb770fd3928b08a7076d14c1486fa6776268799e5bc86a0482b79d96a4d1e1c62b70eea17937ec3a7
   languageName: node
   linkType: hard
 
-"@hyperlane-xyz/utils@npm:18.2.0":
-  version: 18.2.0
-  resolution: "@hyperlane-xyz/utils@npm:18.2.0"
+"@hyperlane-xyz/utils@https://pkg.pr.new/Sovereign-Labs/hyperlane-monorepo/@hyperlane-xyz/utils@30a11ad":
+  version: 18.1.0
+  resolution: "@hyperlane-xyz/utils@https://pkg.pr.new/Sovereign-Labs/hyperlane-monorepo/@hyperlane-xyz/utils@30a11ad"
   dependencies:
     "@cosmjs/encoding": "npm:^0.32.4"
     "@solana/web3.js": "npm:^1.95.4"
@@ -4770,7 +4772,7 @@ __metadata:
       optional: true
     pino-pretty:
       optional: true
-  checksum: 10/6db6677738c037d20773bbf62e6f383a79de0aae5fb516f0f0425c1223439f9d97d95a8f344ad071636e23486bfb15eb0ab1f57fd1ee3630863a2c166b4ff09c
+  checksum: 10/1f5b5732863c62d56b3c7594ee86a0f9cc5e9cc6d5797505a963efc21093a69cba1b7a1130090a7dcf076b574ffebe9a9e326d60fc3eeb8c53b80af516c716ad
   languageName: node
   linkType: hard
 
@@ -4792,9 +4794,9 @@ __metadata:
     "@emotion/styled": "npm:^11.13.0"
     "@headlessui/react": "npm:^2.2.0"
     "@hyperlane-xyz/registry": "npm:23.1.0"
-    "@hyperlane-xyz/sdk": "npm:18.2.0"
-    "@hyperlane-xyz/utils": "npm:18.2.0"
-    "@hyperlane-xyz/widgets": "npm:18.2.0"
+    "@hyperlane-xyz/sdk": "https://pkg.pr.new/Sovereign-Labs/hyperlane-monorepo/@hyperlane-xyz/sdk@30a11ad"
+    "@hyperlane-xyz/utils": "https://pkg.pr.new/Sovereign-Labs/hyperlane-monorepo/@hyperlane-xyz/utils@30a11ad"
+    "@hyperlane-xyz/widgets": "https://pkg.pr.new/Sovereign-Labs/hyperlane-monorepo/@hyperlane-xyz/widgets@30a11ad"
     "@interchain-ui/react": "npm:^1.23.28"
     "@metamask/post-message-stream": "npm:6.1.2"
     "@metamask/providers": "npm:10.2.1"
@@ -4853,16 +4855,16 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@hyperlane-xyz/widgets@npm:18.2.0":
-  version: 18.2.0
-  resolution: "@hyperlane-xyz/widgets@npm:18.2.0"
+"@hyperlane-xyz/widgets@https://pkg.pr.new/Sovereign-Labs/hyperlane-monorepo/@hyperlane-xyz/widgets@30a11ad":
+  version: 18.1.0
+  resolution: "@hyperlane-xyz/widgets@https://pkg.pr.new/Sovereign-Labs/hyperlane-monorepo/@hyperlane-xyz/widgets@30a11ad"
   dependencies:
     "@cosmjs/stargate": "npm:^0.32.4"
     "@cosmos-kit/react": "npm:^2.18.0"
     "@headlessui/react": "npm:^2.1.8"
-    "@hyperlane-xyz/cosmos-sdk": "npm:18.2.0"
-    "@hyperlane-xyz/sdk": "npm:18.2.0"
-    "@hyperlane-xyz/utils": "npm:18.2.0"
+    "@hyperlane-xyz/cosmos-sdk": "npm:18.1.0"
+    "@hyperlane-xyz/sdk": "https://pkg.pr.new/Sovereign-Labs/hyperlane-monorepo/@hyperlane-xyz/sdk@30a11addd107d4c92e22db8c0b14b43d004e421b"
+    "@hyperlane-xyz/utils": "https://pkg.pr.new/Sovereign-Labs/hyperlane-monorepo/@hyperlane-xyz/utils@30a11addd107d4c92e22db8c0b14b43d004e421b"
     "@interchain-ui/react": "npm:^1.23.28"
     "@radixdlt/babylon-gateway-api-sdk": "npm:^1.10.1"
     "@radixdlt/radix-dapp-toolkit": "npm:^2.2.1"
@@ -4879,7 +4881,7 @@ __metadata:
   peerDependencies:
     react: ^18
     react-dom: ^18
-  checksum: 10/b75cea33e05dc2ddb6ad3bce2fc2e2eb21b86fab8fd672bb28811e9ec11422372f8550dc9dd65e9c96dc7dcce0d8e8609429ad28a099968e3243319a8005aac0
+  checksum: 10/4cc855a63cf06c629cddd74ca1bdad15b128a10fe474f42d85197134971870c337941728dcc2f267058b64f48cc258378d69bef58232d30b52040af533b0a633
   languageName: node
   linkType: hard
 
@@ -6291,6 +6293,13 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@noble/ed25519@npm:^2.1.0":
+  version: 2.3.0
+  resolution: "@noble/ed25519@npm:2.3.0"
+  checksum: 10/3b12a7ac401ac625c59ab4b597d415aea3b855cdfa2563529863c9848b6c143b29fb1f0e462acec947bd20ab4fac0d8cfe892231566cbdcf6bdd13532241191b
+  languageName: node
+  linkType: hard
+
 "@noble/hashes@npm:1.3.0":
   version: 1.3.0
   resolution: "@noble/hashes@npm:1.3.0"
@@ -6351,6 +6360,13 @@ __metadata:
   version: 1.6.1
   resolution: "@noble/hashes@npm:1.6.1"
   checksum: 10/74d9ad7b1437a22ba3b877584add3367587fbf818113152f293025d20d425aa74c191d18d434797312f2270458bc9ab3241c34d14ec6115fb16438b3248f631f
+  languageName: node
+  linkType: hard
+
+"@noble/secp256k1@npm:^2.3.0":
+  version: 2.3.0
+  resolution: "@noble/secp256k1@npm:2.3.0"
+  checksum: 10/3e2669aae45612cebccdac466e584e9b35329cc3a28528100dc0bd17c16244336678a0ea663ccad6e32873ea15259ae57cf208f1ce03e475ae063b42e6561e3a
   languageName: node
   linkType: hard
 
@@ -11636,6 +11652,98 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@sovereign-sdk/client@npm:0.1.0-alpha.36":
+  version: 0.1.0-alpha.36
+  resolution: "@sovereign-sdk/client@npm:0.1.0-alpha.36"
+  dependencies:
+    "@types/node": "npm:^18.11.18"
+    "@types/node-fetch": "npm:^2.6.4"
+    abort-controller: "npm:^3.0.0"
+    agentkeepalive: "npm:^4.2.1"
+    form-data-encoder: "npm:1.7.2"
+    formdata-node: "npm:^4.3.2"
+    node-fetch: "npm:^2.6.7"
+  checksum: 10/9a3bd69203af10043f98886badd2ed955bda0a3ead72444f476d4692c0ab27253079edfaad780b5387efbb3ada931ecc169124e44836089ad8c6f36165932705
+  languageName: node
+  linkType: hard
+
+"@sovereign-sdk/modules@npm:^0.1.5":
+  version: 0.1.5
+  resolution: "@sovereign-sdk/modules@npm:0.1.5"
+  dependencies:
+    "@sovereign-sdk/utils": "npm:^0.0.4"
+    "@sovereign-sdk/web3": "npm:^0.10.0"
+  peerDependencies:
+    tsup: ^8.3.0
+    typescript: ^5.6.3
+  checksum: 10/d1e3b27e2b0ea5f2b66cddd52288f2bb7b88abb6832c21340fd79b0c55f698bf79215e1439ee01675ec55dedf895a8ba783b33b39b0e8802bfa09c60c1d3466a
+  languageName: node
+  linkType: hard
+
+"@sovereign-sdk/serializers@npm:^0.1.1":
+  version: 0.1.1
+  resolution: "@sovereign-sdk/serializers@npm:0.1.1"
+  dependencies:
+    "@sovereign-sdk/universal-wallet-wasm": "npm:^0.4.0"
+    "@sovereign-sdk/utils": "npm:^0.0.4"
+    bech32: "npm:^2.0.0"
+    bs58: "npm:^6.0.0"
+  checksum: 10/499f773bbe91b3b8f0e6a2b6434bcfbd9a8f36232ad2998cd81ba9b44d5f3d8b61ab27b66fdd0f46670a42385725bcdca63abab07bc83fad6acd5edae6c52f7c
+  languageName: node
+  linkType: hard
+
+"@sovereign-sdk/signers@npm:^0.2.1":
+  version: 0.2.1
+  resolution: "@sovereign-sdk/signers@npm:0.2.1"
+  dependencies:
+    "@noble/ed25519": "npm:^2.1.0"
+    "@noble/hashes": "npm:^1.5.0"
+    "@noble/secp256k1": "npm:^2.3.0"
+    "@sovereign-sdk/utils": "npm:^0.0.4"
+    ethers: "npm:^6.15.0"
+  peerDependencies:
+    tsup: ^8.3.0
+    typescript: ^5.6.3
+  checksum: 10/7f06afeb963b327558fa329ed35b083c57d225d8a43471e5cf05a1ee734983cb552046fc82f26cbfaffc14fe3dc20bede4bfe049426b85940a845a576c9ab7cd
+  languageName: node
+  linkType: hard
+
+"@sovereign-sdk/universal-wallet-wasm@npm:^0.4.0":
+  version: 0.4.0
+  resolution: "@sovereign-sdk/universal-wallet-wasm@npm:0.4.0"
+  peerDependencies:
+    typescript: ^5.0.0
+  checksum: 10/561b2609b928262333a4f30fd13e944fc2e0b94785e926b82992f9fec9ef9467da18573d4f44d0f16982295a8990122403d1fc03c06f3961d7553a1d9f75aee1
+  languageName: node
+  linkType: hard
+
+"@sovereign-sdk/utils@npm:^0.0.4":
+  version: 0.0.4
+  resolution: "@sovereign-sdk/utils@npm:0.0.4"
+  checksum: 10/db50665963cee314d073be5021613f77f06f30b62a620c037f5ae5f0289cba3e1a3458be08e76afd0aed474f0ac3931e573d38267ed525eeff74bb9738bc5bd2
+  languageName: node
+  linkType: hard
+
+"@sovereign-sdk/web3@npm:^0.10.0":
+  version: 0.10.0
+  resolution: "@sovereign-sdk/web3@npm:0.10.0"
+  dependencies:
+    "@sovereign-sdk/client": "npm:0.1.0-alpha.36"
+    "@sovereign-sdk/serializers": "npm:^0.1.1"
+    "@sovereign-sdk/signers": "npm:^0.2.1"
+    "@sovereign-sdk/universal-wallet-wasm": "npm:^0.4.0"
+    "@sovereign-sdk/utils": "npm:^0.0.4"
+    bech32: "npm:^2.0.0"
+    isomorphic-ws: "npm:^5.0.0"
+    js-base64: "npm:^3.7.7"
+    partysocket: "npm:^1.1.3"
+    ws: "npm:^8.18.1"
+  peerDependencies:
+    typescript: ^5.0.0
+  checksum: 10/25c7eb2220bdeab475f74262a977b0de9c34908479cab86d12cb9748a29ff1fa3688c98f1368aa843a81c83dc559eba6bddc915c4aaafb3855094bd39717cbca
+  languageName: node
+  linkType: hard
+
 "@stablelib/aead@npm:^1.0.1":
   version: 1.0.1
   resolution: "@stablelib/aead@npm:1.0.1"
@@ -12370,6 +12478,16 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@types/node-fetch@npm:^2.6.4":
+  version: 2.6.13
+  resolution: "@types/node-fetch@npm:2.6.13"
+  dependencies:
+    "@types/node": "npm:*"
+    form-data: "npm:^4.0.4"
+  checksum: 10/944d52214791ebba482ca1393a4f0d62b0dbac5f7343ff42c128b75d5356d8bcefd4df77771b55c1acd19d118e16e9bd5d2792819c51bc13402d1c87c0975435
+  languageName: node
+  linkType: hard
+
 "@types/node@npm:*, @types/node@npm:>=13.7.0":
   version: 20.8.8
   resolution: "@types/node@npm:20.8.8"
@@ -12390,6 +12508,15 @@ __metadata:
   version: 12.20.55
   resolution: "@types/node@npm:12.20.55"
   checksum: 10/1f916a06fff02faadb09a16ed6e31820ce170798b202ef0b14fc244bfbd721938c54a3a99836e185e4414ca461fe96c5bb5c67c3d248f153555b7e6347f061dd
+  languageName: node
+  linkType: hard
+
+"@types/node@npm:^18.11.18":
+  version: 18.19.126
+  resolution: "@types/node@npm:18.19.126"
+  dependencies:
+    undici-types: "npm:~5.26.4"
+  checksum: 10/218c61b629ba6f25f1fabd856e04cbc0abc7bc92a546a8acfb1c09dada711dcd86bd1e3bdff7049fc0d86f8b19154d1454ff729e9e442f6f237b3ad20d0a8ebd
   languageName: node
   linkType: hard
 
@@ -14470,6 +14597,13 @@ __metadata:
   languageName: node
   linkType: hard
 
+"base-x@npm:^5.0.0":
+  version: 5.0.1
+  resolution: "base-x@npm:5.0.1"
+  checksum: 10/6e4f847ef842e0a71c6b6020a6ec482a2a5e727f5a98534dbfd5d5a4e8afbc0d1bdf1fd57174b3f0455d107f10a932c3c7710bec07e2878f80178607f8f605c8
+  languageName: node
+  linkType: hard
+
 "base64-js@npm:^1.3.0, base64-js@npm:^1.3.1":
   version: 1.5.1
   resolution: "base64-js@npm:1.5.1"
@@ -14824,6 +14958,15 @@ __metadata:
   languageName: node
   linkType: hard
 
+"bs58@npm:^6.0.0":
+  version: 6.0.0
+  resolution: "bs58@npm:6.0.0"
+  dependencies:
+    base-x: "npm:^5.0.0"
+  checksum: 10/7c9bb2b2d93d997a8c652de3510d89772007ac64ee913dc4e16ba7ff47624caad3128dcc7f360763eb6308760c300b3e9fd91b8bcbd489acd1a13278e7949c4e
+  languageName: node
+  linkType: hard
+
 "bs58check@npm:<3.0.0, bs58check@npm:^2.1.1, bs58check@npm:^2.1.2":
   version: 2.1.2
   resolution: "bs58check@npm:2.1.2"
@@ -15009,6 +15152,16 @@ __metadata:
     normalize-url: "npm:^6.0.1"
     responselike: "npm:^2.0.0"
   checksum: 10/0f4f2001260ecca78b9f64fc8245e6b5a5dcde24ea53006daab71f5e0e1338095aa1512ec099c4f9895a9e5acfac9da423cb7c079e131485891e9214aca46c41
+  languageName: node
+  linkType: hard
+
+"call-bind-apply-helpers@npm:^1.0.1, call-bind-apply-helpers@npm:^1.0.2":
+  version: 1.0.2
+  resolution: "call-bind-apply-helpers@npm:1.0.2"
+  dependencies:
+    es-errors: "npm:^1.3.0"
+    function-bind: "npm:^1.1.2"
+  checksum: 10/00482c1f6aa7cfb30fb1dbeb13873edf81cfac7c29ed67a5957d60635a56b2a4a480f1016ddbdb3395cc37900d46037fb965043a51c5c789ffeab4fc535d18b5
   languageName: node
   linkType: hard
 
@@ -16483,6 +16636,17 @@ __metadata:
   languageName: node
   linkType: hard
 
+"dunder-proto@npm:^1.0.1":
+  version: 1.0.1
+  resolution: "dunder-proto@npm:1.0.1"
+  dependencies:
+    call-bind-apply-helpers: "npm:^1.0.1"
+    es-errors: "npm:^1.3.0"
+    gopd: "npm:^1.2.0"
+  checksum: 10/5add88a3d68d42d6e6130a0cac450b7c2edbe73364bbd2fc334564418569bea97c6943a8fcd70e27130bf32afc236f30982fc4905039b703f23e9e0433c29934
+  languageName: node
+  linkType: hard
+
 "duplexer@npm:^0.1.2":
   version: 0.1.2
   resolution: "duplexer@npm:0.1.2"
@@ -16836,6 +17000,13 @@ __metadata:
   languageName: node
   linkType: hard
 
+"es-define-property@npm:^1.0.1":
+  version: 1.0.1
+  resolution: "es-define-property@npm:1.0.1"
+  checksum: 10/f8dc9e660d90919f11084db0a893128f3592b781ce967e4fccfb8f3106cb83e400a4032c559184ec52ee1dbd4b01e7776c7cd0b3327b1961b1a4a7008920fe78
+  languageName: node
+  linkType: hard
+
 "es-errors@npm:^1.2.1, es-errors@npm:^1.3.0":
   version: 1.3.0
   resolution: "es-errors@npm:1.3.0"
@@ -16882,6 +17053,15 @@ __metadata:
   languageName: node
   linkType: hard
 
+"es-object-atoms@npm:^1.1.1":
+  version: 1.1.1
+  resolution: "es-object-atoms@npm:1.1.1"
+  dependencies:
+    es-errors: "npm:^1.3.0"
+  checksum: 10/54fe77de288451dae51c37bfbfe3ec86732dc3778f98f3eb3bdb4bf48063b2c0b8f9c93542656986149d08aa5be3204286e2276053d19582b76753f1a2728867
+  languageName: node
+  linkType: hard
+
 "es-set-tostringtag@npm:^2.0.3":
   version: 2.0.3
   resolution: "es-set-tostringtag@npm:2.0.3"
@@ -16890,6 +17070,18 @@ __metadata:
     has-tostringtag: "npm:^1.0.2"
     hasown: "npm:^2.0.1"
   checksum: 10/7227fa48a41c0ce83e0377b11130d324ac797390688135b8da5c28994c0165be8b252e15cd1de41e1325e5a5412511586960213e88f9ab4a5e7d028895db5129
+  languageName: node
+  linkType: hard
+
+"es-set-tostringtag@npm:^2.1.0":
+  version: 2.1.0
+  resolution: "es-set-tostringtag@npm:2.1.0"
+  dependencies:
+    es-errors: "npm:^1.3.0"
+    get-intrinsic: "npm:^1.2.6"
+    has-tostringtag: "npm:^1.0.2"
+    hasown: "npm:^2.0.2"
+  checksum: 10/86814bf8afbcd8966653f731415888019d4bc4aca6b6c354132a7a75bb87566751e320369654a101d23a91c87a85c79b178bcf40332839bd347aff437c4fb65f
   languageName: node
   linkType: hard
 
@@ -17652,6 +17844,13 @@ __metadata:
   languageName: node
   linkType: hard
 
+"event-target-polyfill@npm:^0.0.4":
+  version: 0.0.4
+  resolution: "event-target-polyfill@npm:0.0.4"
+  checksum: 10/465f7abfc7d4716365cae732f6940732b0c48315358b228df80d13c85d1b55f2ff8c02c6c98bd1d474fe9e21119d40ff4d907dffe8387ae89ee8a09608365bf9
+  languageName: node
+  linkType: hard
+
 "event-target-shim@npm:^5.0.0":
   version: 5.0.1
   resolution: "event-target-shim@npm:5.0.1"
@@ -18145,6 +18344,13 @@ __metadata:
   languageName: node
   linkType: hard
 
+"form-data-encoder@npm:1.7.2":
+  version: 1.7.2
+  resolution: "form-data-encoder@npm:1.7.2"
+  checksum: 10/227bf2cea083284411fd67472ccc22f5cb354ca92c00690e11ff5ed942d993c13ac99dea365046306200f8bd71e1a7858d2d99e236de694b806b1f374a4ee341
+  languageName: node
+  linkType: hard
+
 "form-data@npm:^4.0.0":
   version: 4.0.0
   resolution: "form-data@npm:4.0.0"
@@ -18156,6 +18362,19 @@ __metadata:
   languageName: node
   linkType: hard
 
+"form-data@npm:^4.0.4":
+  version: 4.0.4
+  resolution: "form-data@npm:4.0.4"
+  dependencies:
+    asynckit: "npm:^0.4.0"
+    combined-stream: "npm:^1.0.8"
+    es-set-tostringtag: "npm:^2.1.0"
+    hasown: "npm:^2.0.2"
+    mime-types: "npm:^2.1.12"
+  checksum: 10/a4b62e21932f48702bc468cc26fb276d186e6b07b557e3dd7cc455872bdbb82db7db066844a64ad3cf40eaf3a753c830538183570462d3649fdfd705601cbcfb
+  languageName: node
+  linkType: hard
+
 "form-data@npm:~2.3.2":
   version: 2.3.3
   resolution: "form-data@npm:2.3.3"
@@ -18164,6 +18383,16 @@ __metadata:
     combined-stream: "npm:^1.0.6"
     mime-types: "npm:^2.1.12"
   checksum: 10/1b6f3ccbf4540e535887b42218a2431a3f6cfdea320119c2affa2a7a374ad8fdd1e60166fc865181f45d49b1684c3e90e7b2190d3fe016692957afb9cf0d0d02
+  languageName: node
+  linkType: hard
+
+"formdata-node@npm:^4.3.2":
+  version: 4.4.1
+  resolution: "formdata-node@npm:4.4.1"
+  dependencies:
+    node-domexception: "npm:1.0.0"
+    web-streams-polyfill: "npm:4.0.0-beta.3"
+  checksum: 10/29622f75533107c1bbcbe31fda683e6a55859af7f48ec354a9800591ce7947ed84cd3ef2b2fcb812047a884f17a1bac75ce098ffc17e23402cd373e49c1cd335
   languageName: node
   linkType: hard
 
@@ -18460,6 +18689,24 @@ __metadata:
   languageName: node
   linkType: hard
 
+"get-intrinsic@npm:^1.2.6":
+  version: 1.3.0
+  resolution: "get-intrinsic@npm:1.3.0"
+  dependencies:
+    call-bind-apply-helpers: "npm:^1.0.2"
+    es-define-property: "npm:^1.0.1"
+    es-errors: "npm:^1.3.0"
+    es-object-atoms: "npm:^1.1.1"
+    function-bind: "npm:^1.1.2"
+    get-proto: "npm:^1.0.1"
+    gopd: "npm:^1.2.0"
+    has-symbols: "npm:^1.1.0"
+    hasown: "npm:^2.0.2"
+    math-intrinsics: "npm:^1.1.0"
+  checksum: 10/6e9dd920ff054147b6f44cb98104330e87caafae051b6d37b13384a45ba15e71af33c3baeac7cb630a0aaa23142718dcf25b45cfdd86c184c5dcb4e56d953a10
+  languageName: node
+  linkType: hard
+
 "get-nonce@npm:^1.0.0":
   version: 1.0.1
   resolution: "get-nonce@npm:1.0.1"
@@ -18471,6 +18718,16 @@ __metadata:
   version: 3.1.1
   resolution: "get-port-please@npm:3.1.1"
   checksum: 10/644872e030cffc58ef25645bfee868782e010774218c0e4e1e05280a72edb9a936aa78b85d01025da8e0635c48c33427dfc9ae9d9398e64da079d0ed6e6595a4
+  languageName: node
+  linkType: hard
+
+"get-proto@npm:^1.0.1":
+  version: 1.0.1
+  resolution: "get-proto@npm:1.0.1"
+  dependencies:
+    dunder-proto: "npm:^1.0.1"
+    es-object-atoms: "npm:^1.0.0"
+  checksum: 10/4fc96afdb58ced9a67558698b91433e6b037aaa6f1493af77498d7c85b141382cf223c0e5946f334fb328ee85dfe6edd06d218eaf09556f4bc4ec6005d7f5f7b
   languageName: node
   linkType: hard
 
@@ -18686,6 +18943,13 @@ __metadata:
   languageName: node
   linkType: hard
 
+"gopd@npm:^1.2.0":
+  version: 1.2.0
+  resolution: "gopd@npm:1.2.0"
+  checksum: 10/94e296d69f92dc1c0768fcfeecfb3855582ab59a7c75e969d5f96ce50c3d201fd86d5a2857c22565764d5bb8a816c7b1e58f133ec318cd56274da36c5e3fb1a1
+  languageName: node
+  linkType: hard
+
 "got@npm:12.1.0":
   version: 12.1.0
   resolution: "got@npm:12.1.0"
@@ -18832,6 +19096,13 @@ __metadata:
   version: 1.0.3
   resolution: "has-symbols@npm:1.0.3"
   checksum: 10/464f97a8202a7690dadd026e6d73b1ceeddd60fe6acfd06151106f050303eaa75855aaa94969df8015c11ff7c505f196114d22f7386b4a471038da5874cf5e9b
+  languageName: node
+  linkType: hard
+
+"has-symbols@npm:^1.1.0":
+  version: 1.1.0
+  resolution: "has-symbols@npm:1.1.0"
+  checksum: 10/959385c98696ebbca51e7534e0dc723ada325efa3475350951363cce216d27373e0259b63edb599f72eb94d6cde8577b4b2375f080b303947e560f85692834fa
   languageName: node
   linkType: hard
 
@@ -19763,6 +20034,15 @@ __metadata:
   languageName: node
   linkType: hard
 
+"isomorphic-ws@npm:^5.0.0":
+  version: 5.0.0
+  resolution: "isomorphic-ws@npm:5.0.0"
+  peerDependencies:
+    ws: "*"
+  checksum: 10/e20eb2aee09ba96247465fda40c6d22c1153394c0144fa34fe6609f341af4c8c564f60ea3ba762335a7a9c306809349f9b863c8beedf2beea09b299834ad5398
+  languageName: node
+  linkType: hard
+
 "isows@npm:1.0.6":
   version: 1.0.6
   resolution: "isows@npm:1.0.6"
@@ -19856,6 +20136,13 @@ __metadata:
   version: 3.7.5
   resolution: "js-base64@npm:3.7.5"
   checksum: 10/97642fdef112cb99aed25a092156029e2f44cef0e4e3bf64dba0b6f8d85b9f4ee80b65ab8fa11a051dfcd09133bcd96c130167afdf90e4e4b21933632157a4f9
+  languageName: node
+  linkType: hard
+
+"js-base64@npm:^3.7.7":
+  version: 3.7.8
+  resolution: "js-base64@npm:3.7.8"
+  checksum: 10/4baa9a222bc094b072933e4894735653b59992477c731879784e3112f21862b08dd5c56b8b23b0b8e43bc5bb514d957621d1892a6c58950f29e12b731fe087b6
   languageName: node
   linkType: hard
 
@@ -20652,6 +20939,13 @@ __metadata:
   languageName: node
   linkType: hard
 
+"math-intrinsics@npm:^1.1.0":
+  version: 1.1.0
+  resolution: "math-intrinsics@npm:1.1.0"
+  checksum: 10/11df2eda46d092a6035479632e1ec865b8134bdfc4bd9e571a656f4191525404f13a283a515938c3a8de934dbfd9c09674d9da9fa831e6eb7e22b50b197d2edd
+  languageName: node
+  linkType: hard
+
 "md5.js@npm:^1.3.4":
   version: 1.3.5
   resolution: "md5.js@npm:1.3.5"
@@ -21431,6 +21725,13 @@ __metadata:
   languageName: node
   linkType: hard
 
+"node-domexception@npm:1.0.0":
+  version: 1.0.0
+  resolution: "node-domexception@npm:1.0.0"
+  checksum: 10/e332522f242348c511640c25a6fc7da4f30e09e580c70c6b13cb0be83c78c3e71c8d4665af2527e869fc96848924a4316ae7ec9014c091e2156f41739d4fa233
+  languageName: node
+  linkType: hard
+
 "node-fetch-native@npm:^1.4.0, node-fetch-native@npm:^1.4.1":
   version: 1.4.1
   resolution: "node-fetch-native@npm:1.4.1"
@@ -22036,6 +22337,15 @@ __metadata:
   version: 1.3.3
   resolution: "parseurl@npm:1.3.3"
   checksum: 10/407cee8e0a3a4c5cd472559bca8b6a45b82c124e9a4703302326e9ab60fc1081442ada4e02628efef1eb16197ddc7f8822f5a91fd7d7c86b51f530aedb17dfa2
+  languageName: node
+  linkType: hard
+
+"partysocket@npm:^1.1.3":
+  version: 1.1.5
+  resolution: "partysocket@npm:1.1.5"
+  dependencies:
+    event-target-polyfill: "npm:^0.0.4"
+  checksum: 10/88f13aa0cd0bbe287b7fdec1108efb1df5c0a0063458963164d25d62f195eb56a78f4fbcd731c5cc1384d02bc2a4a78f707cdb0d8d8c0dfc364ff6518838d464
   languageName: node
   linkType: hard
 
@@ -26061,6 +26371,13 @@ __metadata:
   languageName: node
   linkType: hard
 
+"undici-types@npm:~5.26.4":
+  version: 5.26.5
+  resolution: "undici-types@npm:5.26.5"
+  checksum: 10/0097779d94bc0fd26f0418b3a05472410408877279141ded2bd449167be1aed7ea5b76f756562cb3586a07f251b90799bab22d9019ceba49c037c76445f7cddd
+  languageName: node
+  linkType: hard
+
 "undici-types@npm:~6.21.0":
   version: 6.21.0
   resolution: "undici-types@npm:6.21.0"
@@ -26658,6 +26975,13 @@ __metadata:
   dependencies:
     loose-envify: "npm:^1.0.0"
   checksum: 10/e7842aff036e2e07ce7a6cc3225e707775b969fe3d0577ad64bd24660e3a9ce3017f0b8c22a136566dcd3a151f37b8ed1ccee103b3bd82bd8a571bf80b247bc4
+  languageName: node
+  linkType: hard
+
+"web-streams-polyfill@npm:4.0.0-beta.3":
+  version: 4.0.0-beta.3
+  resolution: "web-streams-polyfill@npm:4.0.0-beta.3"
+  checksum: 10/dcdef67de57d83008f9dc330662b65ba4497315555dd0e4e7bcacb132ffdf8a830eaab8f74ad40a4a44f542461f51223f406e2a446ece1cc29927859b1405853
   languageName: node
   linkType: hard
 
@@ -27301,6 +27625,21 @@ __metadata:
     utf-8-validate:
       optional: true
   checksum: 10/9c796b84ba80ffc2c2adcdfc9c8e9a219ba99caa435c9a8d45f9ac593bba325563b3f83edc5eb067cc6d21b9a6bf2c930adf76dd40af5f58a5ca6859e81858f0
+  languageName: node
+  linkType: hard
+
+"ws@npm:^8.18.1":
+  version: 8.18.3
+  resolution: "ws@npm:8.18.3"
+  peerDependencies:
+    bufferutil: ^4.0.1
+    utf-8-validate: ">=5.0.2"
+  peerDependenciesMeta:
+    bufferutil:
+      optional: true
+    utf-8-validate:
+      optional: true
+  checksum: 10/725964438d752f0ab0de582cd48d6eeada58d1511c3f613485b5598a83680bedac6187c765b0fe082e2d8cc4341fc57707c813ae780feee82d0c5efe6a4c61b6
   languageName: node
   linkType: hard
 
