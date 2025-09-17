@@ -1,14 +1,8 @@
 import {
-  eclipsemainnet,
-  eclipsemainnetAddresses,
   solanamainnet,
   solanamainnetAddresses,
-  solaxy,
-  solaxyAddresses,
-  sonicsvm,
-  sonicsvmAddresses,
-  soon,
-  soonAddresses,
+  solanatestnet,
+  solanatestnetAddresses,
 } from '@hyperlane-xyz/registry';
 import { ChainMap, ChainMetadata } from '@hyperlane-xyz/sdk';
 
@@ -22,21 +16,9 @@ export const chains: ChainMap<ChainMetadata & { mailbox?: Address }> = {
     // SVM chains require mailbox addresses for the token adapters
     mailbox: solanamainnetAddresses.mailbox,
   },
-  eclipsemainnet: {
-    ...eclipsemainnet,
-    mailbox: eclipsemainnetAddresses.mailbox,
-  },
-  soon: {
-    ...soon,
-    mailbox: soonAddresses.mailbox,
-  },
-  sonicsvm: {
-    ...sonicsvm,
-    mailbox: sonicsvmAddresses.mailbox,
-  },
-  solaxy: {
-    ...solaxy,
-    mailbox: solaxyAddresses.mailbox,
+  solanatestnet: {
+    ...solanatestnet,
+    mailbox: solanatestnetAddresses.mailbox,
   },
   // mycustomchain: {
   //   protocol: ProtocolType.Ethereum,
@@ -66,8 +48,6 @@ export const chains: ChainMap<ChainMetadata & { mailbox?: Address }> = {
 // rent account payment for (mostly for) SVM chains added on top of IGP,
 // not exact but should be pretty close to actual payment
 export const chainsRentEstimate: ChainMap<bigint> = {
-  eclipsemainnet: BigInt(Math.round(0.00004019 * 10 ** 9)),
   solanamainnet: BigInt(Math.round(0.00411336 * 10 ** 9)),
-  sonicsvm: BigInt(Math.round(0.00411336 * 10 ** 9)),
-  soon: BigInt(Math.round(0.00000355 * 10 ** 9)),
+  solanatestnet: BigInt(Math.round(0.00411336 * 10 ** 9)),
 };

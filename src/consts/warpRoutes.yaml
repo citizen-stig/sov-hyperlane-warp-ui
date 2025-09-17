@@ -2,5 +2,25 @@
 # These configs will be merged with the warp routes in the configured registry
 # The input here is typically the output of the Hyperlane CLI warp deploy command
 ---
-tokens: []
+tokens:
+  - addressOrDenom: '0xa5fc5563f8dd8752e53f4c8df8128a3ef794e55e0389a1a1e1540851c7713903'
+    chainName: sovstarter
+    collateralAddressOrDenom: token_1ygw3v5sf3lh02admrf3huw6g983tlzqj8uhjls9ghuhqmthfavfqwehd3w
+    connections:
+      - token: ethereum|ethtest|0x59b670e9fA9D0A427751Af201D676719a970857b
+    decimals: 18
+    logoURI: /deployments/warp_routes/ETH/logo.svg
+    name: Ether
+    standard: SovHypSynthetic
+    symbol: nativeETH
+  - addressOrDenom: '0x59b670e9fA9D0A427751Af201D676719a970857b'
+    chainName: ethtest
+    connections:
+      - token: sovereign|sovstarter|0xa5fc5563f8dd8752e53f4c8df8128a3ef794e55e0389a1a1e1540851c7713903
+    decimals: 18
+    logoURI: /deployments/warp_routes/ETH/logo.svg
+    name: Ether
+    standard: EvmHypNative
+    symbol: nativeETH
+  # Mainnet
 options: {}

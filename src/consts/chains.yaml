@@ -18,3 +18,40 @@
 #   protocol: ethereum
 #   rpcUrls:
 #     - http: http://127.0.0.1:8555
+#solanatestnet:
+#  chainId: 1399811150
+#  domainId: 1399811150
+#  name: solanatestnet
+#  displayName: Solana Testnet
+#  isTestnet: true
+#  mailbox: 75HBBLae3ddeneJVrZeyrDfv6vb7SMC3aCpBucSXS5aR
+#  nativeToken:
+#    decimals: 9
+#    name: SOL
+#    symbol: SOL
+#  protocol: sealevel
+#  rpcUrls:
+#    # Update this if needed for a better RPC
+#    - http: https://api.testnet.solana.com
+ethtest:
+  chainId: 31337
+  domainId: 3133790210
+  name: ethtest
+  displayName: Anvil Devnet
+  protocol: ethereum
+  isTestnet: true
+  rpcUrls:
+    - http: http://127.0.0.1:8545
+sovstarter:
+  chainId: 4332
+  domainId: 5577
+  name: sovstarter
+  displayName: Rollup Stater
+  isTestnet: true
+  nativeToken:
+    decimals: 9
+    name: SOV
+    symbol: SOV
+  protocol: sovereign
+  rpcUrls:
+    - http: http://127.0.0.1:12346
