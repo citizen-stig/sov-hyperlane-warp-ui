@@ -40,6 +40,10 @@ ethtest:
   displayName: Anvil Devnet
   protocol: ethereum
   isTestnet: true
+  nativeToken:
+    decimals: 18
+    name: Ether
+    symbol: ETH
   rpcUrls:
     - http: http://127.0.0.1:8545
 sovstarter:
