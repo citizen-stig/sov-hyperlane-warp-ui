@@ -3,41 +3,11 @@
 # Chains already in the SDK need not be included here unless you want to override some fields
 # Schema here: https://github.com/hyperlane-xyz/hyperlane-monorepo/blob/main/typescript/sdk/src/metadata/chainMetadataTypes.ts
 ---
-# Example using local anvil chain:
-# anvil1:
-#   chainId: 31337
-#   domainId: 31337
-#   name: anvil1
-#   protocol: ethereum
-#   rpcUrls:
-#     - http: http://127.0.0.1:8545
-# anvil2:
-#   chainId: 31338
-#   domainId: 31338
-#   name: anvil2
-#   protocol: ethereum
-#   rpcUrls:
-#     - http: http://127.0.0.1:8555
-#solanatestnet:
-#  chainId: 1399811150
-#  domainId: 1399811150
-#  name: solanatestnet
-#  displayName: Solana Testnet
-#  isTestnet: true
-#  mailbox: 75HBBLae3ddeneJVrZeyrDfv6vb7SMC3aCpBucSXS5aR
-#  nativeToken:
-#    decimals: 9
-#    name: SOL
-#    symbol: SOL
-#  protocol: sealevel
-#  rpcUrls:
-#    # Update this if needed for a better RPC
-#    - http: https://api.testnet.solana.com
 ethtest:
   chainId: 31337
   domainId: 3133790210
   name: ethtest
-  displayName: Anvil Devnet
+  displayName: EthTest
   protocol: ethereum
   isTestnet: true
   nativeToken:
@@ -47,14 +17,14 @@ ethtest:
   rpcUrls:
     - http: http://127.0.0.1:8545
 sovstarter:
-  chainId: 4332
-  domainId: 5577
+  chainId: 4321
+  domainId: 5555
   name: sovstarter
-  displayName: Rollup Stater
+  displayName: Sov Starter
   isTestnet: true
   nativeToken:
     decimals: 9
-    name: SOV
+    name: SovStarter Token
     symbol: SOV
   protocol: sovereign
   rpcUrls:

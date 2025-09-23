@@ -3,24 +3,24 @@
 # The input here is typically the output of the Hyperlane CLI warp deploy command
 ---
 tokens:
-  - addressOrDenom: '0xa5fc5563f8dd8752e53f4c8df8128a3ef794e55e0389a1a1e1540851c7713903'
+  - addressOrDenom: '0x9c081539d40ef7b02d359c5d694e006f0c1130097466cd22d062e07065c6987a'
     chainName: sovstarter
-    collateralAddressOrDenom: token_1ygw3v5sf3lh02admrf3huw6g983tlzqj8uhjls9ghuhqmthfavfqwehd3w
+    collateralAddressOrDenom: token_195zght0wmhcx9j462jtj9lypdua4xw07r6jnjfjsddsmzeh2wsfqrhddvf
     connections:
-      - token: ethereum|ethtest|0x59b670e9fA9D0A427751Af201D676719a970857b
+      - token: ethereum|ethtest|0x4ed7c70F96B99c776995fB64377f0d4aB3B0e1C1
     decimals: 18
     logoURI: /deployments/warp_routes/ETH/logo.svg
-    name: Ether
+    name: SovEther
     standard: SovHypSynthetic
-    symbol: nativeETH
-  - addressOrDenom: '0x59b670e9fA9D0A427751Af201D676719a970857b'
+    symbol: ETH
+  - addressOrDenom: '0x4ed7c70F96B99c776995fB64377f0d4aB3B0e1C1'
     chainName: ethtest
     connections:
-      - token: sovereign|sovstarter|0xa5fc5563f8dd8752e53f4c8df8128a3ef794e55e0389a1a1e1540851c7713903
+      - token: sovereign|sovstarter|0x9c081539d40ef7b02d359c5d694e006f0c1130097466cd22d062e07065c6987a
     decimals: 18
     logoURI: /deployments/warp_routes/ETH/logo.svg
     name: Ether
     standard: EvmHypNative
-    symbol: nativeETH
+    symbol: ETH
   # Mainnet
 options: {}
